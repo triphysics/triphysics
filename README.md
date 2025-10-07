@@ -9,13 +9,13 @@ Check out my website: https://sites.google.com/view/tpandey
 ---
 
 <!-- GitHub stats (dark theme example) -->
-![YOUR_USERNAME's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
+![YOUR_USERNAME's GitHub stats](https://github-readme-stats.vercel.app/api?username=triphysics&show_icons=true&theme=dark)
 
 <!-- Top languages -->
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=triphysics&layout=compact&theme=dark)
 
 <!-- Pinned repo cards (like the ones in your screenshot) -->
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_ONE" />
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_TWO" />
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_THREE" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=REPO_ONE" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=REPO_TWO" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=REPO_THREE" />
 
