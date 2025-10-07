@@ -15,7 +15,6 @@ Check out my website: https://sites.google.com/view/tpandey
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=triphysics&layout=compact&theme=dark)
 
 <!-- Pinned repo cards (like the ones in your screenshot) -->
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=REPO_ONE" />
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=REPO_TWO" />
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=REPO_THREE" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=PLATO" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=phonon-maxene-db" />
 
