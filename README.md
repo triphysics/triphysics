@@ -1,29 +1,9 @@
 # Hi! 👋 I'm Tribhuwan
 
-Check out my website: https://sites.google.com/view/tpandey
-
-<!-- Social buttons -->
-[![Twitter](https://img.shields.io/badge/Twitter-@YOUR_TWITTER-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://x.com/Electron_Phonon)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=xVojRaYAAAAJ&hl=en)
-
----
-
-<!-- GitHub stats (dark theme example) -->
-![YOUR_USERNAME's GitHub stats](https://github-readme-stats.vercel.app/api?username=triphysics&show_icons=true&theme=dark)
-
-<!-- Top languages -->
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=triphysics&layout=compact&theme=dark)
-
-<!-- Pinned repo cards (like the ones in your screenshot) -->
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=PLATO" />
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=triphysics&repo=phonon-maxene-db" />
-
-# Tribhuwan Pandey
-
 **Data scientist and computational physicist**
 I build machine-learning models on sensor and instrument data, and run them in production.
 
-Currently R&D Data Scientist at **Sandvik Coromant** (Performance Testing Grades), working at the
+Currently Data Scientist at **Sandvik Coromant** (Performance Testing Grades), working at the
 intersection of industrial AI and machine learning: predictive models for failure detection,
 computer vision for automated wear detection, and the production side that keeps them working —
 MLflow tracking and model registry, scheduled pipelines, drift monitoring and CI/CD on Databricks.
