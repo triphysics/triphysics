@@ -48,7 +48,7 @@ model, MLflow tracking, Dockerized inference, CI, drift monitoring. Reproducible
 ### Stack
 
 `Python` `PyTorch` `scikit-learn` `pandas` `NumPy` `SQL` `R` `Databricks` `MLflow` `Docker`
-`Git` `Linux` `Slurm` `LAMMPS` `COMSOL` `Power BI`
+`Git` `Linux` `Slurm` `LAMMPS` `COMSOL` `Power BI` 
 
 ---
 
@@ -57,6 +57,6 @@ model, MLflow tracking, Dockerized inference, CI, drift monitoring. Reproducible
 [Website](https://triphysics.github.io/) ·
 [Google Scholar](https://scholar.google.com/citations?user=xVojRaYAAAAJ) ·
 [LinkedIn](https://www.linkedin.com/in/tribhuwan-pandey) ·
-[trib.pandey20@gmail.com](mailto:trib.pandey20@gmail.com)
+
 
 Open to data science and ML roles in Sweden.
