@@ -34,7 +34,7 @@ and a research program I proposed, won and ran end to end.
 | | |
 |---|---|
 | **[PLATO](https://github.com/triphysics/PLATO)** | Python toolkit for lattice dynamics and thermal transport. Documented and maintained for external research groups. |
-| **[PyFlex](https://github.com/triphysics/PyFlex)** | Open-source finite-element modeling framework, written from scratch in Python. |
+| **[flexo2d](https://github.com/triphysics/flexo2d)** | Open-source modeling framework to compute flexoelectric properties of two-dimensional material.|
 | **[MX-PHon](https://triphysics.github.io/phonon-maxene-db)** | Curated public database with its own web front-end — FAIR data, browsable by anyone. |
 | **[Crete_workshop](https://github.com/triphysics/Crete_workshop)** | Hands-on teaching notebooks from an international workshop: exercises and worked examples. |
 
