@@ -1,62 +1,51 @@
 # Hi! 👋 I'm Tribhuwan
 
-**Data scientist and computational physicist**
-I build machine-learning models on sensor and instrument data, and run them in production.
+**Data scientist and computational physicist in Uppsala, Sweden**
 
-Currently Data Scientist at **Sandvik Coromant** (Performance Testing Grades), working at the
-intersection of industrial AI and machine learning: predictive models for failure detection,
-computer vision for automated wear detection, and the production side that keeps them working —
-MLflow tracking and model registry, scheduled pipelines, drift monitoring and CI/CD on Databricks.
+I build machine-learning models on images, sensor data and scientific data, and I test carefully where they can be trusted.
 
-Before industry, ten years of computational research at **Oak Ridge National Laboratory** and the
-**University of Antwerp**: large-scale simulation and machine learning on GPU-accelerated
-supercomputers (LUMI, OLCF, NERSC, Flemish Tier-1), 50+ peer-reviewed publications, two US patents,
-and a research program I proposed, won and ran end to end.
+- 🏭 **Now:** Data Scientist (internship) at **Sandvik Coromant**. I develop computer vision models that segment, detect and classify wear on cutting tools, and failure-prediction models on sensor data, deployed on Databricks.
+- 🔬 **Before:** ten years of computational research at **Oak Ridge National Laboratory** and the **University of Antwerp**, with 50+ peer-reviewed papers, two US patents and a EUR 280K research project that I proposed and led.
+- 🔎 **Open to:** data science and machine-learning roles in Sweden.
+
+[Website](https://triphysics.github.io/) · [CV](https://triphysics.github.io/cv/Tribhuwan_Pandey_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/tribhuwan-pandey) · [Google Scholar](https://scholar.google.com/citations?user=xVojRaYAAAAJ)
 
 ---
 
-### What I work on
+### Featured projects
 
-- **Applied ML** — predictive maintenance and failure prediction, anomaly detection, time-series
-  forecasting, computer vision with fine-tuned pretrained models
-- **MLOps** — deployment on Databricks, MLflow, scheduled retraining and scoring, drift monitoring,
-  CI/CD, Docker
-- **AI for science** — training and fine-tuning foundation models for interatomic potentials (MACE),
-  high-throughput simulation workflows, surrogate models
-- **HPC** — multi-node distributed training on GPU systems (ROCm and CUDA), MPI, Slurm; ~35M CPU-hours
-  of Tier-1 allocation planned and managed
-- **LLMs** — retrieval-augmented generation over large technical document collections
+**[flexo2d](https://github.com/triphysics/flexo2d)** · Python package 
+Calculates how 2D materials respond electrically to bending, from quantum-mechanical simulation output. Results for h-BN and MoS₂ agree with published values to about 2%. Structures can be relaxed with pretrained machine-learning potentials (MACE, ORB, UMA), with checks on whether each model is reliable for the task.
+
+**[MX-PHon](https://triphysics.github.io/phonon-maxene-db)** · open database with a web interface  
+Crystal structures, vibrational data and stability for more than 1,000 MXene compounds, searchable in the browser. [Source and data](https://github.com/triphysics/phonon-maxene-db)
+
+**[flexo2d-fem](https://github.com/triphysics/flexo2d-fem)** · finite-element solver  
+A one-dimensional plate solver for flexoelectricity, verified against an exact analytical solution, with measured convergence rates.
+
+**[PLATO](https://github.com/triphysics/PLATO)** · Python scripts for lattice dynamics  
+Analysis and plotting of phonons and thermal conductivity from TDEP, phonopy and ShengBTE.
+
+**[Crete_workshop](https://github.com/triphysics/Crete_workshop)** · teaching notebooks  
+Jupyter notebooks from a workshop I organized at the University of Crete in 2023, on phonons and light emission in 2D materials.
+
+*My work at Sandvik Coromant is company property, so it isn't on GitHub.*
 
 ---
 
-### Projects
+### Writing
+
+- [Isolation forest for industrial anomaly detection](https://triphysics.github.io/posts/isolation-forest-industrial-anomaly-detection.html): a worked Python example on simulated pump faults, including one surprising limitation
+- [How RAG is changing scientific research](https://triphysics.github.io/posts/rag-in-scientific-research.html): how retrieval-augmented generation works, and six systems that use it
+
+---
+
+### What I work with
 
 | | |
 |---|---|
-| **[PLATO](https://github.com/triphysics/PLATO)** | Python toolkit for lattice dynamics and thermal transport. Documented and maintained for external research groups. |
-| **[flexo2d](https://github.com/triphysics/flexo2d)** | Open-source modeling framework to compute flexoelectric properties of two-dimensional material.|
-| **[MX-PHon](https://triphysics.github.io/phonon-maxene-db)** | Curated public database with its own web front-end — FAIR data, browsable by anyone. |
-| **[Crete_workshop](https://github.com/triphysics/Crete_workshop)** | Hands-on teaching notebooks from an international workshop: exercises and worked examples. |
-
-<!-- When the predictive-maintenance pipeline repo is live, add it as the FIRST row:
-| **[name](link)** | End-to-end predictive-maintenance pipeline on open sensor data: ingestion, features,
-model, MLflow tracking, Dockerized inference, CI, drift monitoring. Reproducible in one command. |
--->
-
----
-
-### Stack
-
-`Python` `PyTorch` `scikit-learn` `pandas` `NumPy` `SQL` `R` `Databricks` `MLflow` `Docker`
-`Git` `Linux` `Slurm` `LAMMPS` `COMSOL` `Power BI` 
-
----
-
-### Elsewhere
-
-[Website](https://triphysics.github.io/) ·
-[Google Scholar](https://scholar.google.com/citations?user=xVojRaYAAAAJ) ·
-[LinkedIn](https://www.linkedin.com/in/tribhuwan-pandey) ·
-
-
-Open to data science and ML roles in Sweden.
+| **Machine learning** | PyTorch, TensorFlow, scikit-learn; computer vision, time series, anomaly detection |
+| **Language models and search** | Retrieval-augmented generation, semantic search, PDF layout and table parsing |
+| **Data and deployment** | Python, SQL, R, pandas, Databricks, MLflow, Docker, CI/CD, Power BI |
+| **Large-scale computing** | Multi-node GPU training, Slurm, MPI; LUMI, OLCF, NERSC and the Flemish Tier-1 |
+| **Scientific simulation** | VASP, Quantum ESPRESSO, LAMMPS, MACE, COMSOL |
